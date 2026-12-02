@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   
   <url>
-    <loc>https://pranavchat.com/lvms/2024/06/29/dont-think-of-a-green-elephant/</loc>
+    <loc>https://pranavchat.com/llms/2024/05/12/sampling-in-llms.html</loc>
     
     <lastmod>2026-12-02</lastmod>
     
@@ -11,7 +11,7 @@
   </url>
   
   <url>
-    <loc>https://pranavchat.com/llms/2024/05/12/sampling-in-llms.html</loc>
+    <loc>https://pranavchat.com/lvms/2024/06/29/dont-think-of-a-green-elephant/</loc>
     
     <lastmod>2026-12-02</lastmod>
     
@@ -99,6 +99,13 @@
   </url>
   
   <url>
+    <loc>https://pranavchat.com/tags/G-K-Chesterton/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
     <loc>https://pranavchat.com/tags/Percy-Bysshe-Shelley/</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
@@ -113,27 +120,6 @@
   </url>
   
   <url>
-    <loc>https://pranavchat.com/tags/LVMs/</loc>
-    <lastmod>2026-12-02</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>https://pranavchat.com/tags/Shakespeare/</loc>
-    <lastmod>2026-12-02</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>https://pranavchat.com/tags/G-K-Chesterton/</loc>
-    <lastmod>2026-12-02</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
     <loc>https://pranavchat.com/tags/LLMs/</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
@@ -142,6 +128,20 @@
   
   <url>
     <loc>https://pranavchat.com/tags/Sampling/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://pranavchat.com/tags/LVMs/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://pranavchat.com/tags/Shakespeare/</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>

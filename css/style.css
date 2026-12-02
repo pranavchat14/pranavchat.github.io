@@ -1054,6 +1054,36 @@ body {
     display: none;
   }
 }
+.post-toc {
+  margin: 1rem 0 2rem;
+  padding-left: 1rem;
+  border-left: 2px solid #908d8d;
+  font-size: 0.9em;
+}
+.post-toc .h2 {
+  display: block;
+  margin-bottom: 0.5rem;
+  color: #908d8d;
+  font-size: 0.8em;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+.post-toc ol {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.post-toc ol ol {
+  padding-left: 0.9rem;
+}
+.post-toc a {
+  color: #c9cacc;
+  background: none;
+  text-decoration: none;
+}
+.post-toc a:hover {
+  color: #d480aa;
+}
 .post-list {
   padding: 0;
 }

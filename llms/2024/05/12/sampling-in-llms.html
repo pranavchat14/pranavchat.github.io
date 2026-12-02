@@ -6,16 +6,16 @@
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="HandheldFriendly" content="True">
     <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=5" />
-    <meta name="description" content="LLMs are known to show creativity and produce diverse outputs. But how do they do it?This post explores various methods to achieve diversity and creative unpredictability in LLM outputs.     Determin">
+    <meta name="description" content="LLMs are known to show creativity and produce diverse outputs. But how do they do it?This post explores various methods to achieve diversity and creative unpredictability in LLM outputs.  Determinism">
 <meta property="og:type" content="article">
 <meta property="og:title" content="How LLMs Introduce Creativity">
 <meta property="og:url" content="https://pranavchat.com/llms/2024/05/12/sampling-in-llms.html">
 <meta property="og:site_name" content="Pranav Chaturvedi">
-<meta property="og:description" content="LLMs are known to show creativity and produce diverse outputs. But how do they do it?This post explores various methods to achieve diversity and creative unpredictability in LLM outputs.     Determin">
+<meta property="og:description" content="LLMs are known to show creativity and produce diverse outputs. But how do they do it?This post explores various methods to achieve diversity and creative unpredictability in LLM outputs.  Determinism">
 <meta property="og:locale" content="en_US">
 <meta property="og:image" content="https://pranavchat.com/images/og/2024-05-12-sampling-in-llms.jpg">
 <meta property="article:published_time" content="2024-05-11T21:28:35.000Z">
-<meta property="article:modified_time" content="2026-12-02T19:54:48.996Z">
+<meta property="article:modified_time" content="2026-12-02T20:02:23.706Z">
 <meta property="article:author" content="Pranav Chaturvedi">
 <meta property="article:tag" content="GenAI">
 <meta property="article:tag" content="LLMs">
@@ -178,29 +178,17 @@
   
 
   <div class="content e-content" itemprop="articleBody">
+    
+
+  <nav class="post-toc" aria-label="Table of contents">
+    <span class="h2">Contents</span>
+    <ol class="toc"><li class="toc-item toc-level-1"><a class="toc-link" href="#Determinism-in-LLM-Outputs"><span class="toc-number">1.</span> <span class="toc-text">Determinism in LLM Outputs</span></a></li><li class="toc-item toc-level-1"><a class="toc-link" href="#Sampling"><span class="toc-number">2.</span> <span class="toc-text">Sampling</span></a><ol class="toc-child"><li class="toc-item toc-level-2"><a class="toc-link" href="#Sampling-from-a-Multinomial-Distribution"><span class="toc-number">2.1.</span> <span class="toc-text">Sampling from a Multinomial Distribution</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#Example-of-Token-Selection-Using-Cumulative-Probabilities"><span class="toc-number">2.2.</span> <span class="toc-text">Example of Token Selection Using Cumulative Probabilities</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#Why-this-approach-is-effective"><span class="toc-number">2.3.</span> <span class="toc-text">Why this approach is effective?</span></a></li></ol></li><li class="toc-item toc-level-1"><a class="toc-link" href="#Ways-to-control-determinism"><span class="toc-number">3.</span> <span class="toc-text">Ways to control determinism</span></a><ol class="toc-child"><li class="toc-item toc-level-2"><a class="toc-link" href="#Top-k-Sampling"><span class="toc-number">3.1.</span> <span class="toc-text">Top-k Sampling</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#Top-p-Sampling"><span class="toc-number">3.2.</span> <span class="toc-text">Top-p Sampling</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#Logit-Scaling-Temperature"><span class="toc-number">3.3.</span> <span class="toc-text">Logit Scaling (Temperature):</span></a></li></ol></li><li class="toc-item toc-level-1"><a class="toc-link" href="#Attributions"><span class="toc-number">4.</span> <span class="toc-text">Attributions</span></a></li></ol>
+  </nav>
+
+
     <blockquote>
 <p>LLMs are known to show creativity and produce diverse outputs. But how do they do it?<br>This post explores various methods to achieve diversity and creative unpredictability in LLM outputs.</p>
 </blockquote>
-<!-- toc -->
-
-<ul>
-<li><a href="#Determinism-in-LLM-Outputs">Determinism in LLM Outputs</a></li>
-<li><a href="#Sampling">Sampling</a><ul>
-<li><a href="#Sampling-from-a-Multinomial-Distribution">Sampling from a Multinomial Distribution</a></li>
-<li><a href="#Example-of-Token-Selection-Using-Cumulative-Probabilities">Example of Token Selection Using Cumulative Probabilities</a></li>
-<li><a href="#Why-this-approach-is-effective?">Why this approach is effective?</a></li>
-</ul>
-</li>
-<li><a href="#Ways-to-control-determinism">Ways to control determinism</a><ul>
-<li><a href="#Top-k-Sampling">Top-k Sampling</a></li>
-<li><a href="#Top-p-Sampling">Top-p Sampling</a></li>
-<li><a href="#Logit-Scaling-(Temperature)">Logit Scaling (Temperature):</a></li>
-</ul>
-</li>
-<li><a href="#Attributions">Attributions</a></li>
-</ul>
-<!-- tocstop -->
-
 <h1 id="Determinism-in-LLM-Outputs"><a href="#Determinism-in-LLM-Outputs" class="headerlink" title="Determinism in LLM Outputs"></a>Determinism in LLM Outputs</h1><p>Large Language Models (LLMs), by design, exhibit non-deterministic behavior. This means that they do not generate identical responses to the same input across different instances. As a result, each query, even if repeated under similar conditions, can yield varied outcomes. This variability is fundamental to the design of LLMs, enhancing their ability to produce diverse and creative outputs.</p>
 <p>Take for example these two responses:</p>
 <p><span style="color:blue"><strong>Input:</strong></span> Answer in 10 words. What is an apple?.</p>
