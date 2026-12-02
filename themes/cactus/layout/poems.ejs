@@ -1,0 +1,18 @@
+<%
+  /* Custom layout: renders the /poems/ page as a section listing every post
+     with `layout: poem`, the same way index.ejs lists posts in #writing.
+     Replaces a copy that lived only in an uncommitted working tree. */
+  var poem_posts = site.posts.filter(function (p) { return p.layout === 'poem'; }).sort('date', 'desc');
+%>
+<section id="poems">
+  <%- page.content %>
+  <span class="h1"><a href="<%- url_for(theme.nav.poems) %>"><%= page.title %></a></span>
+  <ul class="post-list">
+    <% poem_posts.each(function (post) { %>
+      <li class="post-item">
+        <%- partial('_partial/post/date', { post: post, class_name: 'meta' }) %>
+        <span><%- partial('_partial/post/title', { post: post, index: true, class_name: '' }) %></span>
+      </li>
+    <% }); %>
+  </ul>
+</section>

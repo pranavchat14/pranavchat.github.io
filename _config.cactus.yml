@@ -1,0 +1,77 @@
+# Site-level overrides for the vendored cactus theme.
+# Kept in the source repo because the theme used to be an uncommitted submodule
+# and this configuration was lost from git. Values reconstructed from the
+# built gh-pages output (commit 6cca348, "Site updated: 2024-07-28").
+
+# Navigation menu (order matters; labels come from theme languages/en.yml)
+nav:
+  home: /
+  about: /about/
+  articles: /archives/
+  projects: /projects
+  poems: /poems
+  search: /search/
+
+social_links:
+  - icon: linkedin
+    link: https://in.linkedin.com/in/pranavchat14
+  - icon: x
+    link: https://x.com/pranavchatman
+  - icon: github
+    link: https://github.com/pranavchat14
+  - icon: mail
+    link: mailto:pranavchat14@gmail.com
+
+logo:
+  enabled: true
+  width: 50
+  height: 50
+  url: /images/logo.webp
+  gravatar: false
+  grayout: true
+
+tags_overview: true   # homepage "Topics" tag cloud
+# The theme's own default icons used to be copied into public/ and one of them,
+# /images/favicon-192x192.png, was the only android icon. The theme no longer
+# ships default images, so point at the site's own icon set.
+favicon:
+  desktop:
+    url: /images/favicon.ico
+    gravatar: false
+  android:
+    url: /images/android-chrome-192x192.png
+    gravatar: false
+  apple:
+    url: /images/apple-touch-icon.png
+    gravatar: false
+
+colorscheme: dark
+page_width: 48
+
+# Currently loads on every page; should be gated to math posts (audit item 10).
+mathjax:
+  enabled: true
+
+copyright:
+  start_year: 2024
+  end_year:
+
+error_404:
+  enabled: true
+
+rss: ""   # picks up config.feed.path and emits <link rel="alternate">
+
+# Social cards. The site previously hardcoded og:image/twitter:image to
+# https://pranavchat.com/ (a page URL, not an image) in an uncommitted copy of
+# head.ejs, so every share rendered a blank card. Hexo's open_graph helper now
+# handles this: per-post `cover:` wins, otherwise this 1200x630 default.
+og_default_image: /images/og-default.png
+
+open_graph:
+  twitter_card: summary_large_image
+  twitter_id: pranavchatman
+  twitter_site: '@pranavchatman'
+
+google_analytics:
+  enabled: true
+  id: G-RVWRJ2KKZZ
