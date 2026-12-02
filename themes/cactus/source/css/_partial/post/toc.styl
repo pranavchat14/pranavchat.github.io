@@ -22,8 +22,12 @@
 
   a
     color: $color-text
-    background: none
     text-decoration: none
+    // NB: `background: none` here would be a shorthand and wipe background-size,
+    // after which .content a:hover paints its whole highlight band over the text
+    // instead of a 6px underline. Reset only the property we mean to.
+    background-image: none
 
     &:hover
       color: $color-link
+      background-image: none
