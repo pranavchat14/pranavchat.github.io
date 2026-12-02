@@ -55,10 +55,10 @@
     <%- partial('./google_analytics.ejs') %>
     <%- partial('./umami_analytics.ejs') %>
     <!-- styles -->
-    <%- css('css/style') %>
+    <link rel="stylesheet" href="<%- url_for('css/style.css') %>?v=<%- asset_version() %>">
     <!-- persian styles -->
     <% if (theme.direction && theme.direction === 'rtl') { %>
-      <%- css('css/rtl') %>
+      <link rel="stylesheet" href="<%- url_for('css/rtl.css') %>?v=<%- asset_version() %>">
     <% } %>
     <!-- rss -->
     <% if (theme.rss === '' && config.feed && config.feed.path) { %>
