@@ -5,6 +5,7 @@ date: 2024-05-12 02:58:35
 tags: [GenAI, LLMs, Sampling]
 permalink: llms/2024/05/12/sampling-in-llms.html
 cover: /blog_images/2024-05-12-sampling-in-llms.webp
+og_image: /images/og/2024-05-12-sampling-in-llms.jpg
 ---
 
 

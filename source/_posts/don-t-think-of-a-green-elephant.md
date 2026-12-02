@@ -5,6 +5,7 @@ date: 2024-06-29 00:19:59
 tags: [GenAI, LVMs]
 permalink: lvms/2024/06/29/dont-think-of-a-green-elephant/
 cover: /blog_images/2024-06-29-dont-think-of-a-green-elephant.webp
+og_image: /images/og/2024-06-29-dont-think-of-a-green-elephant.jpg
 ---
 
 > Text-to-Image models like Stable Diffusion struggle with negation as part of the prompt. We explore here why of it, draw parallels with human thought process and discuss technique that has been developed to deal with it.
