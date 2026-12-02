@@ -1,4 +1,5 @@
 ---
+toc: true
 layout: post
 title: don't think of a green elephant
 date: 2024-06-29 00:19:59
@@ -10,7 +11,6 @@ og_image: /images/og/2024-06-29-dont-think-of-a-green-elephant.jpg
 
 > Text-to-Image models like Stable Diffusion struggle with negation as part of the prompt. We explore here why of it, draw parallels with human thought process and discuss technique that has been developed to deal with it.
 
-<!-- toc -->
 
 # The Elephant in the Room
 

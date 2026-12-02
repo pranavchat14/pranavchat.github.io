@@ -12,6 +12,7 @@
   </header>
   <%- partial('_partial/post/gallery') %>
   <div class="content e-content" itemprop="articleBody">
+    <%- partial('_partial/post/toc', { post: page }) %>
     <%- page.content %>
   </div>
 </article>

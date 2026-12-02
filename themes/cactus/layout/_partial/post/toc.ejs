@@ -1,0 +1,17 @@
+<%#
+  Inline table of contents, opt-in per post with `toc: true` in front matter.
+
+  Built with Hexo's toc() helper, which parses the already-rendered HTML and
+  reads each heading's real `id`. That is the point: the previous TOC came from
+  hexo-insert-toc, which slugifies the raw markdown itself, so its links drifted
+  from the ids the renderer assigns and three sections became unclickable —
+  `’` vs `'`, and a trailing `?` the renderer drops. Here the links and the ids
+  are the same string by construction.
+-%>
+<% var tocHTML = page.toc ? toc(page.content) : '' %>
+<% if (tocHTML !== '') { %>
+  <nav class="post-toc" aria-label="Table of contents">
+    <span class="h2">Contents</span>
+    <%- tocHTML %>
+  </nav>
+<% } %>

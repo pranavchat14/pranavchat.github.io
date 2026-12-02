@@ -1,4 +1,5 @@
 ---
+toc: true
 layout: post
 title: How LLMs Introduce Creativity
 date: 2024-05-12 02:58:35
@@ -13,7 +14,6 @@ og_image: /images/og/2024-05-12-sampling-in-llms.jpg
 This post explores various methods to achieve diversity and creative unpredictability in LLM outputs.
 
 
-<!-- toc -->
 
 
 # Determinism in LLM Outputs
