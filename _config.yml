@@ -83,7 +83,7 @@ meta_generator: true
 date_format: MMM DD, YYYY
 time_format: HH:mm:ss
 ## updated_option supports 'mtime', 'date', 'empty'
-updated_option: 'mtime'
+updated_option: 'date'   # 'mtime' stamped the build time into article:modified_time, feed and sitemap, so every deploy churned those files
 
 # Pagination
 ## Set per_page to 0 to disable pagination
