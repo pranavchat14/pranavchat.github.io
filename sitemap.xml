@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   
   <url>
-    <loc>https://pranavchat.com/2024/07/20/the-tempest---an-excerpt/</loc>
+    <loc>https://pranavchat.com/lvms/2024/06/29/dont-think-of-a-green-elephant/</loc>
     
     <lastmod>2026-12-02</lastmod>
     
@@ -20,7 +20,7 @@
   </url>
   
   <url>
-    <loc>https://pranavchat.com/lvms/2024/06/29/dont-think-of-a-green-elephant/</loc>
+    <loc>https://pranavchat.com/2024/07/20/the-tempest---an-excerpt/</loc>
     
     <lastmod>2026-12-02</lastmod>
     
@@ -127,6 +127,13 @@
   </url>
   
   <url>
+    <loc>https://pranavchat.com/tags/G-K-Chesterton/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
     <loc>https://pranavchat.com/tags/LLMs/</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
@@ -135,13 +142,6 @@
   
   <url>
     <loc>https://pranavchat.com/tags/Sampling/</loc>
-    <lastmod>2026-12-02</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>https://pranavchat.com/tags/G-K-Chesterton/</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
