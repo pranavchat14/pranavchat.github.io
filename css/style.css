@@ -1078,11 +1078,12 @@ body {
 }
 .post-toc a {
   color: #c9cacc;
-  background: none;
   text-decoration: none;
+  background-image: none;
 }
 .post-toc a:hover {
   color: #d480aa;
+  background-image: none;
 }
 .post-list {
   padding: 0;
